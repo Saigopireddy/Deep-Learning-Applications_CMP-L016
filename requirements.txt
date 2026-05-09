@@ -1,0 +1,20 @@
+# RAG Log Analyzer — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML / Embeddings
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+
+# LangChain (orchestration + LLM wrappers)
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# LLM providers (install the one you need)
+langchain-ollama>=0.2.0        # For local Ollama models (default)
+# langchain-openai>=0.2.0      # Uncomment for OpenAI / Azure OpenAI
+# langchain-groq>=0.2.0        # Uncomment for Groq cloud inference
+
+# Utilities
+torch>=2.0.0                   # Required by sentence-transformers
+transformers>=4.40.0
